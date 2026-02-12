@@ -1,0 +1,129 @@
+/* ===== General Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Body Styling ===== */
+body {
+  background-color: #eaeaea;
+  color: #24344e;
+  padding: 50px 10%;
+}
+
+/* ===== Main Title ===== */
+.main-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-family: "Garamond", serif;
+  margin-bottom: 2px;
+  letter-spacing: 2px;
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.subhead {
+    text-align: center;
+    font-size: 1.0rem;
+    font-family: "Verdana", serif;
+    font-style: italic;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+
+}
+
+/* ===== Section Header ===== */
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-left: 4px solid #24344e;
+  padding-left: 10px;
+}
+
+/* ===== Gallery Grid ===== */
+.labels {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+/* ===== Image Styling ===== */
+.labels img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== Hover Animation ===== */
+.labels img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.labels a {
+    text-decoration: none;
+}
+
+.labels a:focus {
+    outline:none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 15px;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+   aspect-ratio: 1 / 1;   /* Forces square */
+  object-fit: cover;     /* Prevents stretching */
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+figcaption {
+  margin-top: 10px;
+}
+
+figcaption h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-family: "Verdana", sans-serif;
+}
+
+.signature {
+    margin: 0;
+  font-style: italic;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+
+
+/* ===== Fade In Animation ===== */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
